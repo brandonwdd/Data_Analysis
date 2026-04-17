@@ -1,0 +1,8 @@
+metric,value
+price_stars_corr,-0.12162790116826772
+price_reviews_corr,-0.017818520720134057
+stars_vs_log_price_slope,-0.2795671843054752
+log_reviews_vs_log_price_slope,-0.30875782712263733
+stars_regression_intercept,2.9590435526301753
+log_reviews_regression_intercept,2.963340342859248
+bestseller_nonbestseller_review_ratio,17.324778591881078

@@ -1,0 +1,8 @@
+metric,value
+corr_rating_log_installs,0.6399275270397086
+corr_log_votes_log_installs,0.8648426984542038
+slope_log_installs_vs_rating,0.9491317334170103
+slope_log_installs_vs_log_rating_count,1.0481491969016081
+intercept_log_installs_vs_rating,4.1202248017475425
+intercept_log_installs_vs_log_rating_count,3.8727855598135053
+top20_developer_install_share_proxy,0.36556689493958816
